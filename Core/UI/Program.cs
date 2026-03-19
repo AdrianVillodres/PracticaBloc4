@@ -33,6 +33,7 @@ namespace Practica.Core.UI
             p2.X = 3.5f;
             Console.WriteLine(p1);
             Console.WriteLine(p2);
+            //Ex3
             Console.WriteLine("------Point2DRef-------");
             Point2DRef p1R = new Point2DRef(2.5f, 2.6f);
             Point2DRef p2R = p1R;
@@ -42,6 +43,9 @@ namespace Practica.Core.UI
             p2R.X = 3.5f;
             Console.WriteLine(p1R);
             Console.WriteLine(p2R);
+            //-------------------------------------------------------------------------
+            //Ex4
+
         }
     }
 }
