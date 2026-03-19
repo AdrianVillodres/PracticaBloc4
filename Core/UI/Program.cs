@@ -55,7 +55,7 @@ namespace Practica.Core.UI
             Console.WriteLine(settings120);*/
             //-------------------------------------------------------------------------
             //Ex4
-            Inventory<string> weaponNames = new Inventory<string>();
+            /*Inventory<string> weaponNames = new Inventory<string>();
             weaponNames.Add("Espasa del Drac");
             weaponNames.Add("Arc de Plata");
 
@@ -75,7 +75,18 @@ namespace Practica.Core.UI
             Console.WriteLine("---------------------------");
             weaponNames.ShowAllItems();
             goldPiles.ShowAllItems();
-            characters.ShowAllItems();
+            characters.ShowAllItems();*/
+            //-------------------------------------------------------------------------
+            //Ex5
+            Console.WriteLine(GameUtils.AreEqual<int>(10, 10));       // True
+            Console.WriteLine(GameUtils.AreEqual<string>("A", "B")); // False
+
+            int[] scores = { 99, 85, 72, 60 };
+            GameUtils.PrintAll<int>(scores);
+
+            string[] maps = { "Bosc", "Desert", "Castell" };
+            Console.WriteLine(GameUtils.GetFirst<string>(maps));
+
         }
     }
 }
