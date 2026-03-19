@@ -24,7 +24,7 @@ namespace Practica.Core.UI
             }*/
             //-------------------------------------------------------------------------
             //Ex2
-            Point2D p1 = new Point2D(2.5f, 2.6f);
+            /*Point2D p1 = new Point2D(2.5f, 2.6f);
             Point2D p2 = p1;
             Console.WriteLine("------Point2D-------");
             Console.WriteLine(p1);
@@ -42,10 +42,40 @@ namespace Practica.Core.UI
             Console.WriteLine("-------------");
             p2R.X = 3.5f;
             Console.WriteLine(p1R);
-            Console.WriteLine(p2R);
+            Console.WriteLine(p2R);*/
+            //-------------------------------------------------------------------------
+            //Ex3
+            /*GraphicSettings defaulti = new GraphicSettings("1920X1080", true, 60);
+            Console.WriteLine(defaulti);
+            //defaulti.TargetFPS = 120;
+
+            var settings120 = defaulti with { TargetFPS = 120 };
+            Console.WriteLine("------------");
+            Console.WriteLine(defaulti);
+            Console.WriteLine(settings120);*/
             //-------------------------------------------------------------------------
             //Ex4
+            Inventory<string> weaponNames = new Inventory<string>();
+            weaponNames.Add("Espasa del Drac");
+            weaponNames.Add("Arc de Plata");
 
+            Inventory<int> goldPiles = new Inventory<int>();
+            goldPiles.Add(100);
+            goldPiles.Add(250);
+
+            //To mantain some order I don't want to uncomment the exercise 1 code, for not to repeat code just uncomment the exercise 1 code
+            Character dalia = new Character("Dalia", 100, Enums.CharacterClass.Mage);
+            Character umbra = new Character("Umbra", 12, Enums.CharacterClass.Warrior);
+            Character verone = new Character("Verone", 50, Enums.CharacterClass.Healer);
+
+            Inventory<Character> characters = new Inventory<Character>();
+            characters.Add(dalia);
+            characters.Add(umbra);
+            characters.Add(verone);
+            Console.WriteLine("---------------------------");
+            weaponNames.ShowAllItems();
+            goldPiles.ShowAllItems();
+            characters.ShowAllItems();
         }
     }
 }
