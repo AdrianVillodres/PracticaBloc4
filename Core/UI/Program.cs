@@ -1,0 +1,47 @@
+﻿using Practica.Core.Models;
+
+namespace Practica.Core.UI
+{
+    public class Program
+    {
+        public static void Main()
+        {
+            //Ex1
+            /*
+            Character dalia = new Character("Dalia", 100, Enums.CharacterClass.Mage);
+            Character umbra = new Character("Umbra", 12, Enums.CharacterClass.Warrior);
+            Character verone = new Character("Verone", 50, Enums.CharacterClass.Healer);
+
+            List<Character> charactersList = new List<Character>();
+
+            charactersList.Add(dalia);
+            charactersList.Add(umbra);
+            charactersList.Add(verone);
+
+            foreach(var item in charactersList)
+            {
+                Console.WriteLine(item);
+            }*/
+            //-------------------------------------------------------------------------
+            //Ex2
+            Point2D p1 = new Point2D(2.5f, 2.6f);
+            Point2D p2 = p1;
+            Console.WriteLine("------Point2D-------");
+            Console.WriteLine(p1);
+            Console.WriteLine(p2);
+            Console.WriteLine("-------------");
+            p2.X = 3.5f;
+            Console.WriteLine(p1);
+            Console.WriteLine(p2);
+            Console.WriteLine("------Point2DRef-------");
+            Point2DRef p1R = new Point2DRef(2.5f, 2.6f);
+            Point2DRef p2R = p1R;
+            Console.WriteLine(p1R);
+            Console.WriteLine(p2R);
+            Console.WriteLine("-------------");
+            p2R.X = 3.5f;
+            Console.WriteLine(p1R);
+            Console.WriteLine(p2R);
+        }
+    }
+}
