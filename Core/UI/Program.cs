@@ -1,6 +1,7 @@
 ﻿using Practica.Core.Models;
 using System;
 using System.Collections;
+using System.Xml.Linq;
 
 namespace Practica.Core.UI
 {
@@ -100,7 +101,7 @@ namespace Practica.Core.UI
             }*/
             //-------------------------------------------------------------------------
             //Ex7
-            string name;
+            /*string name;
             int age;
             Dictionary<string, int> AgeDic = new Dictionary<string, int>();
             for (int i = 0; i <= 3; i++)
@@ -114,6 +115,27 @@ namespace Practica.Core.UI
             foreach (var item in AgeDic)
             {
                 Console.WriteLine($"{item.Key} {item.Value}");
+            }*/
+            //-------------------------------------------------------------------------
+            //Ex8
+            string name;
+            List<string> names = new List<string>();
+            for (int i = 0; i <= 3; i++)
+            {
+                Console.WriteLine("Input the name of the student");
+                name = Console.ReadLine();
+                names.Add(name);
+            }
+            foreach (var item in names)
+            {
+                Console.WriteLine(item);
+            }
+     
+            names.Sort();
+            Console.WriteLine("---------");
+            foreach (var item in names)
+            {
+                Console.WriteLine(item);
             }
         }
     }
