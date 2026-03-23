@@ -1,4 +1,6 @@
 ﻿using Practica.Core.Models;
+using System;
+using System.Collections;
 
 namespace Practica.Core.UI
 {
@@ -27,21 +29,17 @@ namespace Practica.Core.UI
             /*Point2D p1 = new Point2D(2.5f, 2.6f);
             Point2D p2 = p1;
             Console.WriteLine("------Point2D-------");
-            Console.WriteLine(p1);
             Console.WriteLine(p2);
             Console.WriteLine("-------------");
             p2.X = 3.5f;
-            Console.WriteLine(p1);
             Console.WriteLine(p2);
             //Ex3
             Console.WriteLine("------Point2DRef-------");
             Point2DRef p1R = new Point2DRef(2.5f, 2.6f);
             Point2DRef p2R = p1R;
-            Console.WriteLine(p1R);
             Console.WriteLine(p2R);
             Console.WriteLine("-------------");
             p2R.X = 3.5f;
-            Console.WriteLine(p1R);
             Console.WriteLine(p2R);*/
             //-------------------------------------------------------------------------
             //Ex3
@@ -78,14 +76,28 @@ namespace Practica.Core.UI
             characters.ShowAllItems();*/
             //-------------------------------------------------------------------------
             //Ex5
-            Console.WriteLine(GameUtils.AreEqual<int>(10, 10));       // True
+            /*Console.WriteLine(GameUtils.AreEqual<int>(10, 10));       // True
             Console.WriteLine(GameUtils.AreEqual<string>("A", "B")); // False
 
             int[] scores = { 99, 85, 72, 60 };
             GameUtils.PrintAll<int>(scores);
 
             string[] maps = { "Bosc", "Desert", "Castell" };
-            Console.WriteLine(GameUtils.GetFirst<string>(maps));
+            Console.WriteLine(GameUtils.GetFirst<string>(maps));*/
+            //-------------------------------------------------------------------------
+            //Ex6
+            //2.Crea un ArrayList amb valors introduïts per teclat i recorre’l, mostrant els valors per consola.
+            ArrayList items = new ArrayList();
+            for(int i = 0; i <= 3; i++)
+            {
+                Console.WriteLine("Input a number");
+                items.Add(Console.ReadLine());
+            }
+
+            foreach(var item in items)
+            {
+                Console.WriteLine(item);
+            }
 
         }
     }

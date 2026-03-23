@@ -8,8 +8,6 @@ namespace Practica.Core.Models
 {
     public static class GameUtils
     {
-        const string Exception_MSG = "Argument exception";
-        //T GetFirst<T>(T[] items): retorna el primer element de l'array. Si l'array és buit, llença una excepció ArgumentException.
         public static bool AreEqual<T>(T a, T b) => a.Equals(b);
 
         public static void PrintAll<T>(T[] items)
