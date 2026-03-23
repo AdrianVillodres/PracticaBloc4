@@ -87,18 +87,34 @@ namespace Practica.Core.UI
             //-------------------------------------------------------------------------
             //Ex6
             //2.Crea un ArrayList amb valors introduïts per teclat i recorre’l, mostrant els valors per consola.
-            ArrayList items = new ArrayList();
+            /*ArrayList items = new ArrayList();
             for(int i = 0; i <= 3; i++)
             {
-                Console.WriteLine("Input a number");
+                Console.WriteLine("Input something");
                 items.Add(Console.ReadLine());
             }
 
             foreach(var item in items)
             {
                 Console.WriteLine(item);
+            }*/
+            //-------------------------------------------------------------------------
+            //Ex7
+            string name;
+            int age;
+            Dictionary<string, int> AgeDic = new Dictionary<string, int>();
+            for (int i = 0; i <= 3; i++)
+            {
+                Console.WriteLine("Input the name of the student");
+                name = Console.ReadLine();
+                Console.WriteLine("Input the age of the student");
+                age = Int32.Parse(Console.ReadLine());
+                AgeDic.Add(name, age);
             }
-
+            foreach (var item in AgeDic)
+            {
+                Console.WriteLine($"{item.Key} {item.Value}");
+            }
         }
     }
 }
