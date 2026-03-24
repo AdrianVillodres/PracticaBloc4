@@ -1,6 +1,7 @@
 ﻿using Practica.Core.Models;
 using System;
 using System.Collections;
+using System.Linq;
 using System.Xml.Linq;
 using static System.Formats.Asn1.AsnWriter;
 
@@ -157,8 +158,48 @@ namespace Practica.Core.UI
             {
                 Console.WriteLine(item);
             }*/
-            
+            //-------------------------------------------------------------------------
+            //Ex10
+            /*
+            ArrayList items = new ArrayList();
+            items.Add("Maria");
+            items.Add("Joan");
+            items.Add("Anna");
+            items.Add(42);
+            items.Add(true);
+            foreach (var item in items)
+                Console.WriteLine(item);
 
+            items.RemoveRange(3, 2);
+            items.Insert(1, "Pere");
+            Console.WriteLine($"Anna esta a la llista?: {items.Contains("Anna")}");
+            string[] stringList = items.Cast<string>().ToArray();
+            foreach (var item in stringList)
+                Console.WriteLine(item);*/
+            //-------------------------------------------------------------------------
+            //Ex11
+            /*
+             8. Crea un programa que:
+            Declari una List<int> amb els números [5, 10, 15, 20, 25].
+            Afegeixi 30 al final de la llista.
+            Insereixi 7 a la primera posició.
+            Elimini el número 15.
+            Ordeni la llista en ordre descendent.
+            Filtri els nombres parells i els mostri per pantalla.
+             */
+
+            List<int> numberList = [5, 10, 15, 20, 25];
+            Predicate<int> esParell = n => n % 2 == 0;
+            numberList.Add(30);
+            numberList.Insert(0, 7);
+            numberList.Remove(15);
+            numberList.OrderDescending();
+            foreach(int item in numberList)
+            {
+                if(esParell(item))
+                    Console.WriteLine(item);
+            }
+            
         }
     }
 }
