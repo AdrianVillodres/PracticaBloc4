@@ -188,7 +188,7 @@ namespace Practica.Core.UI
             Filtri els nombres parells i els mostri per pantalla.
              */
 
-            List<int> numberList = [5, 10, 15, 20, 25];
+            /*List<int> numberList = [5, 10, 15, 20, 25];
             Predicate<int> esParell = n => n % 2 == 0;
             numberList.Add(30);
             numberList.Insert(0, 7);
@@ -198,8 +198,58 @@ namespace Practica.Core.UI
             {
                 if(esParell(item))
                     Console.WriteLine(item);
+            }*/
+
+            //-------------------------------------------------------------------------
+            //Ex12
+            /*
+             Creï un Dictionary<string, int> per emmagatzemar noms d'estudiants i les seves edats.
+            Afegeixi els següents valors:
+            "Marc" → 21
+            "Laura" → 19 
+            "Pau" → 22
+            Mostri el diccionari per pantalla.
+            Pregunti a l’usuari un nom i indiqui si existeix en el diccionari.
+            Si el nom hi és, mostri la seva edat.
+            Esborri "Laura" del diccionari.
+            Iteri per totes les entrades i les mostri per pantalla.
+             */
+
+            string name;
+            Dictionary<string, int> students = new Dictionary<string, int>();
+
+            students.Add("Marc", 21);
+            students.Add("Laura", 19);
+            students.Add("Pau", 22);
+
+            foreach(var item in students)
+            {
+                Console.WriteLine($"{item.Key} {item.Value}");
             }
-            
+            Console.WriteLine("Input a name");
+            name = Console.ReadLine();
+
+            if (students.Keys.Contains(name))
+            {
+                var result = students.Where(s => s.Key.Contains(name));
+                foreach (var item in result)
+                {
+                    Console.WriteLine(item.Value);
+                }
+
+            }
+
+            var result2 = students.Where(s => s.Key == "Laura");
+            foreach (var item in result2)
+            {
+                students.Remove(item.Key);
+            }
+
+            foreach (var item in students)
+            {
+                Console.WriteLine($"{item.Key} {item.Value}");
+            }
+
         }
     }
 }
