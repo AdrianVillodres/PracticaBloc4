@@ -2,6 +2,7 @@
 using System;
 using System.Collections;
 using System.Xml.Linq;
+using static System.Formats.Asn1.AsnWriter;
 
 namespace Practica.Core.UI
 {
@@ -139,8 +140,7 @@ namespace Practica.Core.UI
             }*/
             //-------------------------------------------------------------------------
             //Ex9
-            //5. Troba els nombres parells en una llista d'enters introduïts per teclat i mostra’ls per consola.
-            int num;
+            /*int num;
             List<int> numbers = new List<int>();
             List<int> PairNumbers = new List<int>();
             Predicate<int> esParell = n => n % 2 == 0;
@@ -156,7 +156,9 @@ namespace Practica.Core.UI
             foreach(var item in numbers)
             {
                 Console.WriteLine(item);
-            }
+            }*/
+            
+
         }
     }
 }
