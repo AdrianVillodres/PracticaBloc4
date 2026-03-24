@@ -118,7 +118,7 @@ namespace Practica.Core.UI
             }*/
             //-------------------------------------------------------------------------
             //Ex8
-            string name;
+            /*string name;
             List<string> names = new List<string>();
             for (int i = 0; i <= 3; i++)
             {
@@ -134,6 +134,26 @@ namespace Practica.Core.UI
             names.Sort();
             Console.WriteLine("---------");
             foreach (var item in names)
+            {
+                Console.WriteLine(item);
+            }*/
+            //-------------------------------------------------------------------------
+            //Ex9
+            //5. Troba els nombres parells en una llista d'enters introduïts per teclat i mostra’ls per consola.
+            int num;
+            List<int> numbers = new List<int>();
+            List<int> PairNumbers = new List<int>();
+            Predicate<int> esParell = n => n % 2 == 0;
+            for (int i = 0; i <= 10; i++)
+            {
+                Console.WriteLine("Input a number");
+                num = Int32.Parse(Console.ReadLine());
+                if (esParell(num)) 
+                    numbers.Add(num);
+
+            }
+            Console.WriteLine("----------");
+            foreach(var item in numbers)
             {
                 Console.WriteLine(item);
             }
